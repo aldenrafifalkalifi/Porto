@@ -1,1 +1,233 @@
-babba
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio Alden Rafif Al-Kalifi, lulusan SMAS Al-Huda Jatiagung 2026 dari Lampung Selatan." />
+  <meta name="theme-color" content="#06222f" />
+  <title>Alden Rafif Al-Kalifi - Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/66aa7c98b3.js" crossorigin="anonymous"></script>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <!-- Bilah atas -->
+  <header class="topbar">
+    <div class="topbar-inner container">
+      <a class="brand" href="#home" data-nav>Alden<span class="brand-rest"> Rafif Al-Kalifi</span></a>
+      <nav class="topnav" aria-label="Menu utama">
+        <a href="#about" data-nav>Tentang</a>
+        <a href="#skills" data-nav>Keahlian</a>
+        <a href="#my-works" data-nav>Proyek</a>
+        <a href="#contact-me" data-nav>Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Penanda bagian di sisi kanan -->
+  <nav class="dots" aria-label="Navigasi bagian">
+    <a href="#home" data-nav><span class="dot-label">Beranda</span><span class="dot"></span></a>
+    <a href="#about" data-nav><span class="dot-label">Tentang</span><span class="dot"></span></a>
+    <a href="#skills" data-nav><span class="dot-label">Keahlian</span><span class="dot"></span></a>
+    <a href="#my-works" data-nav><span class="dot-label">Proyek</span><span class="dot"></span></a>
+    <a href="#contact-me" data-nav><span class="dot-label">Kontak</span><span class="dot"></span></a>
+  </nav>
+
+  <main id="main">
+
+    <!-- BERANDA -->
+    <section class="section hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-greet">Hai, saya</p>
+          <h1 class="hero-name">Alden Rafif<br />Al-Kalifi</h1>
+          <p class="hero-lead">
+            Lulusan SMAS Al-Huda Jatiagung 2026 dari Lampung Selatan, terbiasa berpikir strategis lewat dunia game.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#skills">Lihat keahlian</a>
+            <a class="btn btn-ghost" href="#contact-me">Hubungi saya</a>
+          </div>
+        </div>
+        <div class="portrait">
+          <img src="./img-1.png" alt="Foto Alden Rafif Al-Kalifi" />
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Gulir ke bagian Tentang">
+        <span>Gulir</span><i class="fas fa-angle-down"></i>
+      </a>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title">Tentang saya</h2>
+          <p class="body-text">
+            Saya Alden Rafif Al-Kalifi, lulusan SMAS Al-Huda Jatiagung tahun 2026 dengan nilai rata-rata 83. Saya
+            senang belajar hal baru, mudah menyesuaikan diri, dan terus berusaha berkembang.
+          </p>
+          <p class="body-text">
+            Hobi bermain game melatih saya berpikir strategis, mengambil keputusan dengan cepat dan tepat, serta
+            bekerja sama dalam tim. Bagi saya, hasil terbaik datang dari keseimbangan antara produktivitas dan
+            istirahat.
+          </p>
+        </div>
+        <dl class="facts">
+          <div><dt>Sekolah</dt><dd>SMAS Al-Huda Jatiagung</dd></div>
+          <div><dt>Tahun lulus</dt><dd>2026</dd></div>
+          <div><dt>Nilai rata-rata</dt><dd>83</dd></div>
+          <div><dt>Lokasi sekolah</dt><dd>Jati Agung, Lampung Selatan, Lampung</dd></div>
+          <div><dt>Minat</dt><dd>Dunia game</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="skills-head">
+          <h2 class="section-title">Keahlian</h2>
+          <div class="chips" role="group" aria-label="Filter keahlian">
+            <button class="chip" type="button" data-filter="all" aria-pressed="true">Semua</button>
+            <button class="chip" type="button" data-filter="office" aria-pressed="false">Microsoft Office</button>
+            <button class="chip" type="button" data-filter="pribadi" aria-pressed="false">Kemampuan pribadi</button>
+          </div>
+        </div>
+
+        <div class="skill-grid" data-reveal>
+          <article class="skill" data-cat="office" style="--i:0">
+            <span class="skill-icon ic-word"><i class="fas fa-file-word"></i></span>
+            <h3>Word</h3>
+            <p>Menulis dan merapikan dokumen.</p>
+          </article>
+          <article class="skill" data-cat="office" style="--i:1">
+            <span class="skill-icon ic-excel"><i class="fas fa-file-excel"></i></span>
+            <h3>Excel</h3>
+            <p>Mengolah data dalam tabel.</p>
+          </article>
+          <article class="skill" data-cat="office" style="--i:2">
+            <span class="skill-icon ic-ppt"><i class="fas fa-file-powerpoint"></i></span>
+            <h3>PowerPoint</h3>
+            <p>Menyusun slide presentasi.</p>
+          </article>
+          <article class="skill" data-cat="pribadi" style="--i:3">
+            <span class="skill-icon ic-soft"><i class="fas fa-clock"></i></span>
+            <h3>Mengelola waktu</h3>
+            <p>Membagi waktu antara tugas dan istirahat.</p>
+          </article>
+          <article class="skill" data-cat="pribadi" style="--i:4">
+            <span class="skill-icon ic-soft"><i class="fas fa-bolt"></i></span>
+            <h3>Bekerja di bawah tekanan</h3>
+            <p>Tetap fokus saat tenggat dekat.</p>
+          </article>
+          <article class="skill" data-cat="pribadi" style="--i:5">
+            <span class="skill-icon ic-soft"><i class="fas fa-lightbulb"></i></span>
+            <h3>Beradaptasi</h3>
+            <p>Cepat menyesuaikan diri dengan hal baru.</p>
+          </article>
+          <article class="skill" data-cat="pribadi" style="--i:6">
+            <span class="skill-icon ic-soft"><i class="fas fa-users"></i></span>
+            <h3>Kerja sama tim</h3>
+            <p>Berkoordinasi dan berbagi peran dengan rekan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYEK -->
+    <section class="section works" id="my-works">
+      <div class="container">
+        <h2 class="section-title">Proyek</h2>
+        <p class="body-text works-intro">Karya yang sudah selesai akan tampil di sini.</p>
+
+        <div class="project-grid">
+          <!-- Untuk menambah proyek: salin satu blok <article class="project"> lalu ganti gambar, judul, dan deskripsinya. -->
+          <article class="project">
+            <div class="project-thumb" aria-hidden="true"><i class="fas fa-laptop-code"></i></div>
+            <div class="project-body">
+              <span class="badge">Segera datang</span>
+              <h3>Proyek pertama sedang disiapkan</h3>
+              <p>Tautan dan penjelasan proyek akan ditambahkan setelah selesai.</p>
+              <div class="tech"><i class="fab fa-html5"></i><i class="fab fa-css3-alt"></i></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="section contact" id="contact-me">
+      <div class="container">
+        <h2 class="contact-title">Mari terhubung.</h2>
+        <p class="body-text">Punya pertanyaan atau ingin berkenalan? Kirim pesan lewat email atau Instagram.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:aldenrafif123@gmail.com"><i class="fas fa-envelope"></i> aldenrafif123@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/aldenrfif?igsh=c2doZzd6cDloNnFr" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> @aldenrfif</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Alden Rafif Al-Kalifi</p>
+  </footer>
+
+  <script>
+    (function () {
+      var sections = document.querySelectorAll("main section[id]");
+      var navLinks = document.querySelectorAll("[data-nav]");
+
+      function setActive(id) {
+        navLinks.forEach(function (a) {
+          var on = a.getAttribute("href") === "#" + id;
+          a.classList.toggle("is-active", on);
+          if (on) { a.setAttribute("aria-current", "true"); } else { a.removeAttribute("aria-current"); }
+        });
+      }
+      setActive("home");
+
+      if ("IntersectionObserver" in window) {
+        // Penanda bagian aktif: bagian yang melewati tengah layar
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) { if (e.isIntersecting) { setActive(e.target.id); } });
+        }, { rootMargin: "-45% 0px -45% 0px" });
+        sections.forEach(function (s) { spy.observe(s); });
+
+        // Kartu keahlian muncul bergantian saat bagian terlihat
+        var reveal = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { e.target.classList.add("in-view"); reveal.unobserve(e.target); }
+          });
+        }, { threshold: 0.15 });
+        document.querySelectorAll("[data-reveal]").forEach(function (el) { reveal.observe(el); });
+      } else {
+        document.querySelectorAll("[data-reveal]").forEach(function (el) { el.classList.add("in-view"); });
+      }
+
+      // Filter keahlian
+      var chips = document.querySelectorAll(".chip");
+      var cards = document.querySelectorAll(".skill");
+      chips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var f = chip.getAttribute("data-filter");
+          chips.forEach(function (c) { c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+          cards.forEach(function (card) {
+            card.hidden = !(f === "all" || card.getAttribute("data-cat") === f);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+
+</html>
